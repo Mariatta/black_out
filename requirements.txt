@@ -3,5 +3,5 @@ black==26.10.1
 cachetools==8.0.4
 celery==5.7.0
 gidgethub==6.0.1
-requests==2.20.1
+requests==2.34.2
 redis==2.10.6
